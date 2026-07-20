@@ -14,7 +14,7 @@ int code(string s) {
         else {
             st.pop();
             if (st.empty()){
-                st.push(i);  // new base
+                st.push(i); 
             }else
                 maxLen = max(maxLen, i - st.top());
         }
@@ -22,8 +22,8 @@ int code(string s) {
     return maxLen;
 }
 int main() {
-    cout << code("(()") << endl;    // 2
-    cout << code(")()())") << endl; // 4
-    cout << code("") << endl;        // 0
+    cout << code("(()") << endl;    
+    cout << code(")()())") << endl; 
+    cout << code("") << endl;        
     return 0;
 }
